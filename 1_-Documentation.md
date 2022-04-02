@@ -1,5 +1,5 @@
 ## Introduction and Overview
-[[/images/pds_web_analytics_arch.drawio.png/]]
+[[https://github.com/NASA-PDS/web-analytics/blob/main/images/pds_web_analytics_arch.drawio.png]]
 
 
 ## Data Pipeline and Backend
