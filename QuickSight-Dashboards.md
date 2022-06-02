@@ -34,15 +34,15 @@ For more info on scheduling refreshes, view the documentation [here](https://doc
 
 The `All PDS` Dashboard is organized into several pages, each containing visuals created from the PDS dataset. The first page displays usage and metrics aggregated across all the PDS Nodes while the others focus on the information coming from a single Node.
 
-## Fullscreen Mode
+## Fullscreening a Visual
 
 To get a better look at a visual, click it once to "select" it in the sheet. Then, click the "fullscreen" icon in the top right menu. Click the icon again to reset the size.
 
 ![image](https://user-images.githubusercontent.com/9289796/171684866-a209f9b5-33b6-4125-8567-04770d689b64.png)
 
-## Change the time-span for a plot
+## Selecting a more specific time series in a Bar Chart
 
-Select a
+By default, each bar chart aggregates data transfer by month over the entire timespan of the dataset. To change the time interval, click a bar on the chart and select one of the "Drill down" or "Drill up" options that appears in the menu. You can view by Quarter, Month, Week, and Day. To return to the default view, click the "Reset" button in the top left of the QS UI.
 
 ## Filtering Data in a Visual
 
