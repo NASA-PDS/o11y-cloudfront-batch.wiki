@@ -62,7 +62,9 @@ There are two ways to exclude data types from a dashboard visual:
 
 ### Add a new filter to a visual
 1. In the dashboard, click the visual you would like to filter.
-1. Click "Filter" on the left side the dashboard to open the Filters panel
+1. Click "Filter" on the left side the dashboard to open the Filters panel. 
+ 
+    **NOTE: The filter pane is hidden on smaller browser windows you don't see it right away, try increasing the width of your browser window.**
 
     ![image](https://user-images.githubusercontent.com/9289796/171703235-349e23b9-e8b9-470b-994c-c6261c7e2d1b.png)  
 1. Click the "+" icon to create a new filter for the selected visual and then choose a field that you want to filter.
