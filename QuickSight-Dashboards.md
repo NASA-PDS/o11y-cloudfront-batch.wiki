@@ -42,7 +42,14 @@ To get a better look at a visual, click it once to "select" it in the sheet. The
 
 ## Selecting a more specific time series in a Bar Chart
 
-By default, each bar chart aggregates data transfer by month over the entire timespan of the dataset. To change the time interval, click a bar on the chart and select one of the "Drill down" or "Drill up" options that appears in the menu. You can view by Quarter, Month, Week, and Day. To return to the default view, click the "Reset" button in the top left of the QS UI.
+By default, each bar chart aggregates data transfer by month over the entire timespan of the dataset. To change the time interval, click a bar on the chart and select one of the "Drill down" or "Drill up" options that appears in the menu.
+
+<img width="1451" alt="image" src="https://user-images.githubusercontent.com/9289796/171695364-b9163eae-94e3-4651-a5e0-f08a5d174d91.png">
+
+You can view by Quarter, Month, Week, and Day. To return to the default view, click the "Reset" button in the top left of the QS UI.
+
+![image](https://user-images.githubusercontent.com/9289796/171695709-bf18895f-869a-4fc1-83f2-a5a3cd0d1c71.png)
+
 
 ## Filtering Data in a Visual
 
