@@ -11,17 +11,17 @@ To learn more, view the [QuickSight User Manual](https://docs.aws.amazon.com/qui
 - AWS Athena
 - AWS QuickSight
 
-# Setting up
-
 # PDS Dataset
 
 The PDS QuickSight Dashboard references the `prd_vw_all_agg` dataset imported from AWS Athena. This table aggregates server logs from all the PDS Node sites over the past year (2021).
 
 <img width="636" alt="image" src="https://user-images.githubusercontent.com/9289796/171528205-9fc6851d-7214-4b8e-b94c-7966ccee9600.png">
 
+
 You can schedule refreshes for a dataset in QS so that any updates in AWS will be automatically pushed to the respective dashboard. The following illustration shows this basic workflow:
 
 ![image](https://user-images.githubusercontent.com/9289796/171527654-71a44f1e-1f7f-4a02-b35b-11cefc93cd98.png)
+
 
 For more info on scheduling refreshes, view the documentation [here](https://docs.aws.amazon.com/quicksight/latest/user/refreshing-data.html).
 
@@ -29,10 +29,14 @@ For more info on scheduling refreshes, view the documentation [here](https://doc
 
 # PDS Dashboard
 
-Once you've subscribed to QS and activated your account
-
 <img width="1512" alt="image" src="https://user-images.githubusercontent.com/9289796/171527942-43f734ae-69c6-4011-8c63-beb680b030b8.png">
 
+
+The `All PDS` Dashboard is organized into several pages, each containing data visualizations of the dataset. The first page displays usage and metrics aggregated across all the PDS Nodes while the others focus on the information coming from a single Node.
+
+## Filtering Data in a Visual
+
+## Focusing on a specific time-span
 
 ***
 
