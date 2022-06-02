@@ -13,7 +13,7 @@ To learn more, view the [QuickSight User Manual](https://docs.aws.amazon.com/qui
 
 # PDS Dataset
 
-The PDS QuickSight Dashboard references the `prd_vw_all_agg` dataset imported from AWS Athena. This table aggregates server logs from all the PDS Node sites over the past year (2021).
+The PDS QuickSight Dashboard references the `prd_vw_all_agg` dataset imported from AWS Athena. This table aggregates PDS Node server logs for each day from 11-29-20 to 3-22-22. We've filtered out requests for the data archives contained within each site so we could focus on the tools and web services. See "Filters" below for more info on that.
 
 <img width="636" alt="image" src="https://user-images.githubusercontent.com/9289796/171528205-9fc6851d-7214-4b8e-b94c-7966ccee9600.png">
 
@@ -41,6 +41,8 @@ To get a better look at a visual, click it once to "select" it in the sheet. The
 ![image](https://user-images.githubusercontent.com/9289796/171684866-a209f9b5-33b6-4125-8567-04770d689b64.png)
 
 ## Change the time-span for a plot
+
+Select a
 
 ## Filtering Data in a Visual
 
