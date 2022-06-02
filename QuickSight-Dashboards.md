@@ -32,11 +32,21 @@ For more info on scheduling refreshes, view the documentation [here](https://doc
 <img width="1512" alt="image" src="https://user-images.githubusercontent.com/9289796/171527942-43f734ae-69c6-4011-8c63-beb680b030b8.png">
 
 
-The `All PDS` Dashboard is organized into several pages, each containing data visualizations of the dataset. The first page displays usage and metrics aggregated across all the PDS Nodes while the others focus on the information coming from a single Node.
+The `All PDS` Dashboard is organized into several pages, each containing visuals created from the PDS dataset. The first page displays usage and metrics aggregated across all the PDS Nodes while the others focus on the information coming from a single Node.
+
+## Fullscreen Mode
+
+To get a better look at a visual, click it once to "select" it in the sheet. Then, click the "fullscreen" icon in the top right menu. Click the icon again to reset the size.
+
+![image](https://user-images.githubusercontent.com/9289796/171684866-a209f9b5-33b6-4125-8567-04770d689b64.png)
+
+## Change the time-span for a plot
 
 ## Filtering Data in a Visual
 
-## Focusing on a specific time-span
+If you'd like to 
+
+
 
 ***
 
