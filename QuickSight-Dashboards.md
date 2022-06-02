@@ -55,9 +55,31 @@ You can view by Quarter, Month, Week, and Day. To return to the default view, cl
 
 There are two ways to exclude data types from a dashboard visual:
 
-1) Click the data type in the visual or key and select one of the "Focus only on" or "Exclude" options that appears in the menu.
-2) Add a new filter
-- To do this
+### Focus/ Exclude a data type
+1. In the dashboard, click a data type in the visual or it's key.
+1. Select one of the "Focus only on" or "Exclude" options that appears in the menu.
+1. To return to the original visual, click the "Reset" button in the top left of the QS UI.
+
+### Add a new filter to a visual
+1. In the dashboard, click the visual you would like to filter.
+1. Click "Filter" on the left side the dashboard to open the Filters panel
+1. Click the "+" icon to create a new filter for the selected visual and then choose a field that you want to filter.
+1. Click the new filter in the pane to configure it. You can also click the three dots icon to the right of the new filter and select "Edit".
+1. In the Edit filter pane that opens, for Applied to, choose one of the following options.
+
+- Only this visual – The filter applies to the selected item only.
+
+- Some visuals – The filter applies to visuals with valid column mappings.
+
+- All visuals of this dataset – The filter applies to all the items based on this dataset.
+
+- All applicable visuals – The filter applies to any visuals that have valid column mappings.
+
+Depending on the data type of the field, your remaining options for configuring the filter vary. For more information about the types of filters you can create and their configurations, see [Filter types in Amazon QuickSight](https://docs.aws.amazon.com/quicksight/latest/user/filtering-types.html).
+
+
+![image](https://user-images.githubusercontent.com/9289796/171703235-349e23b9-e8b9-470b-994c-c6261c7e2d1b.png)
+
 
 
 
