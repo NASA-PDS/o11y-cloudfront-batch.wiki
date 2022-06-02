@@ -67,15 +67,15 @@ There are two ways to exclude data types from a dashboard visual:
 1. Click the new filter in the pane to configure it. You can also click the three dots icon to the right of the new filter and select "Edit".
 1. In the Edit filter pane that opens, for Applied to, choose one of the following options.
 
-- Only this visual – The filter applies to the selected item only.
+    - **Only this visual** – The filter applies to the selected item only.
 
-- Some visuals – The filter applies to visuals with valid column mappings.
+    - **Some visuals** – The filter applies to visuals with valid column mappings.
 
-- All visuals of this dataset – The filter applies to all the items based on this dataset.
+    - **All visuals of this dataset** – The filter applies to all the items based on this dataset.
 
-- All applicable visuals – The filter applies to any visuals that have valid column mappings.
+    - **All applicable visuals** – The filter applies to any visuals that have valid column mappings.
 
-Depending on the data type of the field, your remaining options for configuring the filter vary. For more information about the types of filters you can create and their configurations, see [Filter types in Amazon QuickSight](https://docs.aws.amazon.com/quicksight/latest/user/filtering-types.html).
+    Depending on the data type of the field, your remaining options for configuring the filter vary. For more information about the types of filters you can create and their configurations, see [Filter types in Amazon QuickSight](https://docs.aws.amazon.com/quicksight/latest/user/filtering-types.html).
 
 
 ![image](https://user-images.githubusercontent.com/9289796/171703235-349e23b9-e8b9-470b-994c-c6261c7e2d1b.png)
