@@ -53,7 +53,11 @@ You can view by Quarter, Month, Week, and Day. To return to the default view, cl
 
 ## Filtering Data in a Visual
 
-If you'd like to 
+There are two ways to exclude data types from a dashboard visual:
+
+1) Click the data type in the visual or key and select one of the "Focus only on" or "Exclude" options that appears in the menu.
+2) Add a new filter
+- To do this
 
 
 
