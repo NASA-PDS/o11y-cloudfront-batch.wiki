@@ -49,6 +49,10 @@ Contains logs relevant to engineering node which is like a central management no
 | en-http-pds-proxy | April 8, 2022 |
 | en-http-pdsweb1 | September 2, 2022 |
 
+### Creating Athena Tables
+
+
+
 
 ## Dashboard and Data Visualization Layer
 
